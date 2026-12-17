@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Daily — LeetCode Coach",
+  "version": "1.0.0",
+  "description": "Daily DSA practice reminders and step-by-step hints alongside LeetCode.",
+  "permissions": ["storage", "alarms", "notifications", "activeTab"],
+  "host_permissions": ["https://leetcode.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "DSA Daily", "default_popup": "popup.html" },
+  "content_scripts": [{ "matches": ["https://leetcode.com/problems/*"], "js": ["content.js"], "css": ["content.css"] }]
+}
